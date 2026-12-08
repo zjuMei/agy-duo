@@ -1,0 +1,12 @@
+{
+  "name": "agy-duo",
+  "displayName": "AGY Duo",
+  "logo": "assets/icon.svg",
+  "version": "1.6.0",
+  "description": "Explicit /duo and /duo-check collaboration between Antigravity and Codex across any workspace, powered by a local multi-project stdio MCP bridge.",
+  "suggestedPrompts": [
+    "/duo 评审当前方案并找出潜在风险",
+    "/duo-check",
+    "/duo @new 对比两种架构实现方案"
+  ]
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.venv/
+*.log
+/runtime.json
+/installation.json
+/preferences.json
+/sessions/
+/logs/
+/inbox/

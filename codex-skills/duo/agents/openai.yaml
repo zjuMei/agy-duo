@@ -1,0 +1,8 @@
+interface:
+  display_name: "duo"
+  icon_small: "./assets/icon-128.png"
+  icon_large: "./assets/icon-512.png"
+  short_description: "在当前 Codex 会话加入反重力发起的独立分析与联合互审"
+  default_prompt: "$duo"
+policy:
+  allow_implicit_invocation: false

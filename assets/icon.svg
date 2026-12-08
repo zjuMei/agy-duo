@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1254 1254" width="1024" height="1024">
+  <title>AGY Duo</title>
+  <defs>
+    <path id="ring" d="M289 257H414C603 257 797 445 797 627C797 694 773 757 726 811C694 790 662 761 638 727C662 696 675 659 675 627C675 516 514 378 390 378H341C301 378 271 405 271 448V804C271 846 299 874 341 874H396C441 874 483 859 526 834C550 868 583 903 620 930C553 975 489 997 423 997H289C209 997 149 937 149 857V397C149 318 209 257 289 257Z"/>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#FFCA63"/>
+      <stop offset=".21" stop-color="#54F6BC"/>
+      <stop offset=".41" stop-color="#13E5E8"/>
+      <stop offset=".72" stop-color="#0094FF"/>
+      <stop offset="1" stop-color="#006CFA"/>
+    </linearGradient>
+    <linearGradient id="arc" x1=".4" y1=".29" x2="1.02" y2=".47">
+      <stop stop-color="#5479FE" stop-opacity="0"/>
+      <stop offset=".64" stop-color="#586CFA"/>
+      <stop offset="1" stop-color="#3430F9"/>
+    </linearGradient>
+    <linearGradient id="violet" gradientTransform="rotate(180 .5 .5)" x2=".09" y2="1">
+      <stop stop-color="#A4A1FF"/>
+      <stop offset=".49" stop-color="#5267FD"/>
+      <stop offset="1" stop-color="#180CFA"/>
+    </linearGradient>
+    <radialGradient id="cyan" gradientTransform="rotate(180 .5 .5)" cx=".01" cy=".47" r=".55">
+      <stop stop-color="#13DCF8"/>
+      <stop offset=".54" stop-color="#248CFF" stop-opacity=".84"/>
+      <stop offset="1" stop-color="#254EFC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1254" height="1254" fill="#000000"/>
+  <use xlink:href="#ring" fill="url(#sky)"/>
+  <use xlink:href="#ring" fill="url(#arc)"/>
+  <g transform="rotate(180 627 627)">
+    <use xlink:href="#ring" fill="url(#violet)"/>
+    <use xlink:href="#ring" fill="url(#cyan)"/>
+  </g>
+</svg>

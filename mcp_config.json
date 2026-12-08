@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "bridge": {
+      "command": "python3",
+      "args": [
+        "-I",
+        "-B",
+        "${PLUGIN_ROOT}/scripts/mcp_server.py"
+      ],
+      "tools": {
+        "duo_bridge": {
+          "eager": true
+        }
+      }
+    }
+  }
+}
